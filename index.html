@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Моя автобіографія</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">Автобіографія</h1>
+
+    
+    <nav class="menu">
+      <ul>
+        <li><a href="#childhood">Дитинство</a></li>
+        <li><a href="#school">Школа</a></li>
+        <li><a href="#university">ВНЗ</a></li>
+        <li><a href="#grades">Таблиця успішності</a></li>
+        <li><a href="#form">Реєстрація</a></li>
+      </ul>
+    </nav>
+
+    
+    <img src="photo1.jpg" alt="Моє фото" class="photo">
+
+    
+    <section id="childhood">
+      <h2>Дитинство</h2>
+      <p>
+        Я народився у мальовничому місті <strong>Свалява</strong>, що на Закарпатті.
+        Мої <a href="father.html" target="_blank">батько</a> та 
+        <a href="mother.html" target="_blank">мати</a> завжди підтримували мене у всіх починаннях.
+        З ранніх років мене цікавили комп’ютери, подорожі та природа рідного краю.
+      </p>
+    </section>
+
+    
+    <section id="school">
+      <h2>Школа</h2>
+      <p>
+        Я навчався у <em>Свалявській загальноосвітній школі №1 імені Томаша Масарика</em>.
+        Там я здобув ґрунтовні знання, брав участь у предметних олімпіадах, конкурсах та спортивних змаганнях.
+      </p>
+      <p>
+        У школі я полюбив інформатику та англійську мову — саме вони стали поштовхом до вибору майбутньої професії.
+      </p>
+    </section>
+
+    
+    <section id="university">
+      <h2>ВНЗ</h2>
+      <p>
+        Нині я навчаюся в <strong>Ужгородському національному університеті</strong> 
+        на <strong>факультеті інформаційних технологій</strong>. 
+        Тут я опановую програмування, веброзробку та сучасні ІТ-технології.
+        У вільний час займаюся спортом, музикою та самоосвітою.
+      </p>
+    </section>
+
+    
+    <section id="grades">
+      <h2>Таблиця успішності</h2>
+      <table>
+        <tr><th>Предмет</th><th>Оцінка</th></tr>
+        <tr><td>Програмування</td><td>95</td></tr>
+        <tr><td>Вища математика</td><td>84</td></tr>
+        <tr><td>Комп’ютерні мережі</td><td>92</td></tr>
+        <tr><td>Англійська мова</td><td>89</td></tr>
+        <tr><td>Алгоритми та структури даних</td><td>88</td></tr>
+      </table>
+    </section>
+
+    
+    <section id="form">
+      <h2>Реєстрація користувача на форумі</h2>
+      <form>
+        <fieldset>
+          <legend>Особисті дані</legend>
+          <label>Ім’я:</label>
+          <input type="text" name="name" required>
+          <label>Прізвище:</label>
+          <input type="text" name="surname" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Контактна інформація</legend>
+          <label>Email:</label>
+          <input type="email" name="email" required>
+          <label>Пароль:</label>
+          <input type="password" name="password" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Стать</legend>
+          <label><input type="radio" name="gender" value="male"> Чоловіча</label>
+          <label><input type="radio" name="gender" value="female"> Жіноча</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Інтереси</legend>
+          <label><input type="checkbox" name="interests" value="it"> ІТ</label>
+          <label><input type="checkbox" name="interests" value="music"> Музика</label>
+          <label><input type="checkbox" name="interests" value="sports"> Спорт</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Країна</legend>
+          <select name="country">
+            <option>Україна</option>
+            <option>Польща</option>
+            <option>Словаччина</option>
+          </select>
+          <label>Коментар:</label>
+          <textarea name="comment" rows="4"></textarea>
+        </fieldset>
+
+        <div class="buttons">
+          <button type="submit">Зареєструватися</button>
+          <button type="reset">Очистити</button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+</body>
+</html>

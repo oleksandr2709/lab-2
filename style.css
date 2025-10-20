@@ -1,0 +1,184 @@
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(to bottom, #0057b7 50%, #ffd700 50%);
+    background-attachment: fixed;
+    color: #222;
+  }
+  
+  
+  .container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  
+  .title {
+    text-align: center;
+    font-size: 22px;
+    font-family: "Palatino Linotype", serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  
+  
+  .menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    border-top: 2px solid blue;
+    border-bottom: 2px solid blue;
+    padding: 10px 0;
+    font-family: "Comic Sans MS", cursive;
+    font-size: 16px;
+  }
+  
+  .menu a {
+    color: blue;
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 12px;
+    transition: 0.3s;
+  }
+  .menu a:hover {
+    background-color: rgba(0, 0, 255, 0.1);
+    transform: scale(1.05);
+  }
+  
+  
+  section h2 {
+    color: blue;
+    font-family: "Comic Sans MS", cursive;
+    font-size: 16px;
+    border-top: 2px solid blue;
+    border-bottom: 2px solid blue;
+    padding: 5px 0;
+    text-align: center;
+  }
+  
+  
+  .photo {
+    display: block;
+    margin: 20px auto;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  }
+  
+  
+  #childhood p {
+    text-align: justify;
+    font-family: "Times New Roman", serif;
+    font-size: 14px;
+    text-transform: capitalize;
+  }
+  
+ 
+  a:visited {
+    color: blue;
+  }
+  
+  
+  #school, #university {
+    text-align: center;
+    background-image: url('');
+    background-repeat: repeat;
+    border-radius: 15px;
+    padding: 10px;
+  }
+  
+  
+  #school em {
+    font-style: italic;
+  }
+  
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  th, td {
+    border: 1px solid #aaa;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  th {
+    background-color: #d6e4ff;
+    font-weight: bold;
+  }
+  
+  tr:nth-child(even) {
+    background-color: #f5f7ff;
+  }
+  
+  
+  form {
+    margin-top: 20px;
+  }
+  
+  fieldset {
+    border: 2px solid #0057b7;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #f9fbff;
+  }
+  
+  legend {
+    color: #0057b7;
+    font-weight: bold;
+    padding: 0 10px;
+  }
+  
+  label {
+    display: block;
+    margin: 6px 0 3px 0;
+  }
+  
+  input, select, textarea {
+    width: 100%;
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+  }
+  
+  textarea {
+    resize: vertical;
+  }
+  
+  .buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+  }
+  
+  button {
+    background-color: #0057b7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background-color: #003f8c;
+  }
+  
